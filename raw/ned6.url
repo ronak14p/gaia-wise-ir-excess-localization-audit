@@ -1,0 +1,1 @@
+https://ned.ipac.caltech.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=select+prefname%2Cra%2Cdec%2Cprefphytype%2Cz+from+objdir+where+1%3Dcontains%28point%28%27ICRS%27%2Cra%2Cdec%29%2Ccircle%28%27ICRS%27%2C353.88516033694015%2C-0.07361180991359333%2C0.005%29%29&MAXREC=500000

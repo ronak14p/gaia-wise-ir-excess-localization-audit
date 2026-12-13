@@ -1,0 +1,1 @@
+https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=select+ra%2Cdec%2Cmjd%2Cw1mpro%2Cw2mpro%2Cw1sigmpro%2Cw2sigmpro%2Cw1snr%2Cw2snr%2Ccc_flags%2Cqual_frame%2Cqi_fact%2Csaa_sep%2Cmoon_masked+from+neowiser_p1bs_psd+where+contains%28point%28ra%2Cdec%29%2Ccircle%28249.7386354709792%2C-28.51378458718352%2C0.00111%29%29%3D1&MAXREC=500000

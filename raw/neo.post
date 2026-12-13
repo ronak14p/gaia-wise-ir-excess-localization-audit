@@ -1,0 +1,12 @@
+[
+  "https://irsa.ipac.caltech.edu/TAP/sync",
+  {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "select TAP_UPLOAD.mytable.sid,ra,dec,mjd,w1mpro,w2mpro,w1sigmpro,w2sigmpro,w1snr,w2snr,cc_flags,qual_frame,qi_fact,saa_sep,moon_masked from neowiser_p1bs_psd where contains(point(ra,dec),circle(TAP_UPLOAD.mytable.ura,TAP_UPLOAD.mytable.udec,0.001111111111))=1",
+    "UPLOAD": "mytable,param:table",
+    "MAXREC": 500000
+  },
+  "be0baee9af1f1c4d81e83d36e9914639bad1dad4da1c9a1ce5cbf94e82e88a01"
+]
